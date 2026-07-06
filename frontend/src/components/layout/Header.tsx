@@ -9,6 +9,7 @@ const navLinks = [
   { to: '/gallery', label: '갤러리' },
   { to: '/order', label: '주문하기' },
   { to: '/location', label: '찾아오기' },
+  { to: '/brand', label: '브랜드 소개' },
 ];
 
 export function Header() {

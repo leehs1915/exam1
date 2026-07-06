@@ -10,6 +10,7 @@ import { GalleryPage } from './pages/Gallery';
 import { OrderPage } from './pages/Order';
 import { OrderComplete } from './pages/OrderComplete';
 import { LocationPage } from './pages/Location';
+import { BrandPage } from './pages/Brand';
 
 import { AdminLogin } from './pages/admin/Login';
 import { AdminDashboard } from './pages/admin/Dashboard';
@@ -43,6 +44,7 @@ export default function App() {
         <Route path="/order" element={<PublicLayout><OrderPage /></PublicLayout>} />
         <Route path="/order/:orderNumber" element={<PublicLayout><OrderComplete /></PublicLayout>} />
         <Route path="/location" element={<PublicLayout><LocationPage /></PublicLayout>} />
+        <Route path="/brand" element={<PublicLayout><BrandPage /></PublicLayout>} />
 
         {/* 관리자 페이지 */}
         <Route path="/admin/login" element={<AdminLogin />} />

@@ -1,0 +1,26 @@
+name = "daechubread-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGINS = "https://daechubread.pages.dev,https://f280d12c.daechubread.pages.dev,http://localhost:5173"
+
+# wrangler secret put ADMIN_PASSWORD_HASH
+# wrangler secret put ADMIN_JWT_SECRET
+
+[[d1_databases]]
+binding = "DB"
+database_name = "daechubread-db"
+database_id = "27778f42-cb1d-4ddb-8714-107dce88db0b"
+
+# R2: Cloudflare 대시보드에서 R2 활성화 후 아래 주석 해제
+# [[r2_buckets]]
+# binding = "IMAGES"
+# bucket_name = "daechubread-images"
+
+[dev]
+port = 8787
+
+[env.production]
+vars = { ALLOWED_ORIGINS = "https://daechubread.pages.dev" }
